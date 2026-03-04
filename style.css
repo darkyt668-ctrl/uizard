@@ -16,5 +16,121 @@
 }
    
 .b-tn{
-    margin: 0 auto;
+   display: flex;
+   flex-direction: row;
+   align-content: center;
+   justify-content: center;
 }
+
+:root {
+    --bg-color: #f4f4f9;
+    --card-bg: #ffffff;
+    --text-main: #333;
+    --text-sub: #888;
+    --accent: #6c63ff;
+}
+
+body {
+    background-color: #d1d1d1; /* Background to simulate the desk/laptop look */
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.phone-container {
+    width: 350px;
+    height: 600px;
+    background: var(--card-bg);
+    border-radius: 40px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    padding: 30px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.task-count {
+    font-size: 14px;
+    color: var(--text-sub);
+    vertical-align: middle;
+}
+
+.add-task {
+    color: var(--text-sub);
+    font-size: 15px;
+    margin-bottom: 25px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #f0f0f0;
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.task-item:hover {
+    transform: translateX(5px);
+}
+
+.task-title {
+    font-size: 15px;
+    margin: 0;
+    color: var(--text-main);
+}
+
+.task-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 10px;
+    color: var(--text-sub);
+    margin-top: 5px;
+    align-items: center;
+}
+
+.priority-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+}
+
+.red { background-color: #ff5f5f; }
+
+.chevron {
+    font-size: 20px;
+    color: var(--text-sub);
+}
+
+.bottom-nav {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    color: var(--text-sub);
+}
+
+
